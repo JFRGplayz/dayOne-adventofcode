@@ -5,6 +5,7 @@ on:
     paths:
       - 'input.txt'
       - 'solve.py'
+      - 'solve_least.py'
       - '.github/workflows/solve.yml'
   workflow_dispatch:
 
@@ -17,3 +18,4 @@ jobs:
         with:
           python-version: '3.x'
       - run: python solve.py
+      - run: python solve_least.py
